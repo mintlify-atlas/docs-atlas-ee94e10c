@@ -1,0 +1,67 @@
+{
+  "projectType": "general",
+  "projectName": "Yooper P.I.R.",
+  "projectDescription": "Yooper Paranormal Investigations & Research (Yooper P.I.R.) is a paranormal investigation and research organization based in Michigan's Upper Peninsula, conducting field investigations, documenting evidence, and sharing findings about haunted and unexplained locations.",
+  "theme": "almond",
+  "primaryColor": "#5B2D8E",
+  "lightColor": "#EDE7F6",
+  "darkColor": "#2D1458",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "About",
+        "groups": [
+          {
+            "group": "Welcome",
+            "pages": ["introduction", "our-team", "mission-and-values"]
+          },
+          {
+            "group": "The Paranormal",
+            "pages": ["paranormal-101", "types-of-spirits", "investigation-methodology"]
+          }
+        ]
+      },
+      {
+        "tab": "Investigations",
+        "groups": [
+          {
+            "group": "Case Files",
+            "pages": ["investigations/overview", "investigations/notable-cases", "investigations/evidence-gallery"]
+          },
+          {
+            "group": "Locations",
+            "pages": ["investigations/upper-peninsula-haunts", "investigations/historical-sites"]
+          }
+        ]
+      },
+      {
+        "tab": "Get Involved",
+        "groups": [
+          {
+            "group": "Work With Us",
+            "pages": ["get-involved/request-investigation", "get-involved/join-the-team", "get-involved/submit-your-story"]
+          },
+          {
+            "group": "Resources",
+            "pages": ["resources/equipment-guide", "resources/faq", "resources/contact"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Field paranormal investigations of haunted locations across Michigan's Upper Peninsula",
+    "Evidence collection and analysis using EMF detectors, digital voice recorders, and night-vision cameras",
+    "Documentation of EVP (Electronic Voice Phenomena) and other paranormal evidence",
+    "Investigation request service for property owners and businesses",
+    "Community storytelling and submission of personal paranormal experiences",
+    "Research into the history and lore of Upper Peninsula haunted locations"
+  ],
+  "publicApiSurface": [
+    "Request an investigation",
+    "Submit a paranormal story",
+    "Join the team",
+    "Browse case files",
+    "Contact Yooper P.I.R."
+  ]
+}

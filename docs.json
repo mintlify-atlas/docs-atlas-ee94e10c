@@ -1,72 +1,64 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "Yooper P.I.R.",
+  "theme": "almond",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
-  },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "primary": "#5B2D8E",
+    "light": "#EDE7F6",
+    "dark": "#2D1458"
   },
   "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
     "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "type": "github",
+      "href": "https://github.com/joshmayo24/joshmayo24.github.io"
     }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "github": "https://github.com/joshmayo24/joshmayo24.github.io"
     }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "About",
+        "groups": [
+          {
+            "group": "Welcome",
+            "pages": ["introduction", "our-team", "mission-and-values"]
+          },
+          {
+            "group": "The Paranormal",
+            "pages": ["paranormal-101", "types-of-spirits", "investigation-methodology"]
+          }
+        ]
+      },
+      {
+        "tab": "Investigations",
+        "groups": [
+          {
+            "group": "Case Files",
+            "pages": ["investigations/overview", "investigations/notable-cases", "investigations/evidence-gallery"]
+          },
+          {
+            "group": "Locations",
+            "pages": ["investigations/upper-peninsula-haunts", "investigations/historical-sites"]
+          }
+        ]
+      },
+      {
+        "tab": "Get Involved",
+        "groups": [
+          {
+            "group": "Work With Us",
+            "pages": ["get-involved/request-investigation", "get-involved/join-the-team", "get-involved/submit-your-story"]
+          },
+          {
+            "group": "Resources",
+            "pages": ["resources/equipment-guide", "resources/faq", "resources/contact"]
+          }
+        ]
+      }
+    ]
   }
 }
